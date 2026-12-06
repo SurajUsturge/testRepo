@@ -1,1 +1,6 @@
+<<<<<<< HEAD
 Login verify code modified script code - modifiy one more for chery pick
+=======
+Login verify code modified script code - modifiy one more for chery pick
+
+>>>>>>> origin/test2
